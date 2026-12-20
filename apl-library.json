@@ -1,0 +1,20 @@
+{
+  "name": "licenseid",
+  "package": "licenseid",
+  "version": "1.0.0",
+  "title": "مكتبة licenseid للغة APL",
+  "description": "مكتبة licenseid للغة APL. كلمات عربية للغة APL تلف حزمة licenseid.",
+  "entry": "licenseid_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "licenseid"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "licenseid"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-licenseid"
+}
